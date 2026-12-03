@@ -1,36 +1,77 @@
-# === Google / Gemini 登录必需 ===
-google.com
-googleapis.com
-gstatic.com
-oauth2.googleapis.com
-accounts.google.com
-generativelanguage.googleapis.com
-cloudcode-pa.googleapis.com
-clientservices.googleapis.com
-aistudio-pa.googleapis.com
 
-# === Google AI Studio / Gemini Web ===
-aistudio.google.com
-gemini.google.com
+# ==================================================
+# Harvey Fake-IP Exclude
+# Repository: S020500254/HarveyClashRules
+# Purpose: Mihomo / Clash Meta Fake-IP exclusion
+# Updated: 2026-12-03
+# ==================================================
 
-# === Google OAuth 相关 ===
-ssl.gstatic.com
-www.gstatic.com
-apis.google.com
+# ---------- Google / Gemini ----------
++.google.com
++.googleapis.com
++.gstatic.com
++.googleusercontent.com
++.googleapis.cn
++.google.cn
++.googleapis.com
++.googleusercontent.com
++.googleapis.com.cn
++.googlevideo.com
++.gvt1.com
++.oauth2.googleapis.com
++.generativelanguage.googleapis.com
++.cloudcode-pa.googleapis.com
++.clientservices.googleapis.com
++.aistudio-pa.googleapis.com
++.aistudio.google.com
++.gemini.google.com
 
-# === Synology 登录必需 ===
-synology.com
-global.synology.com
+# ---------- Google OAuth ----------
++.ssl.gstatic.com
++.apis.google.com
 
-# === 你当前配置中需要排除 fake-ip 的域名（保持一致） ===
-ts.net
-tailscale.com
-controlplane.tailscale.com
-login.tailscale.com
-githubusercontent.com
-msftconnecttest.com
-msftncsi.com
+# ---------- WeChat Core ----------
++.wechat.com
++.weixin.com
++.weixin.qq.com
++.wx.qq.com
++.servicewechat.com
 
-sourcephotonics.com
-spprdeap.sourcephotonics.com
+# ---------- WeChat Image / Avatar CDN ----------
++.qpic.cn
++.qlogo.cn
++.gtimg.com
+
+# ---------- WeChat Voice / Media ----------
++.short.weixin.qq.com
++.long.weixin.qq.com
++.tenpay.com
+
+# ---------- Tencent CDN / Cloud ----------
++.myqcloud.com
++.tencent-cloud.net
++.tencent-cloud.com
+
+# ---------- Synology ----------
++.synology.com
++.global.synology.com
+
+# ---------- Tailscale ----------
++.ts.net
++.tailscale.com
++.controlplane.tailscale.com
++.login.tailscale.com
+
+# ---------- GitHub ----------
++.githubusercontent.com
+
+# ---------- Windows Network Connectivity ----------
++.msftconnecttest.com
++.msftncsi.com
+
+# ---------- Source Photonics ----------
++.sourcephotonics.com
++.spprdeap.sourcephotonics.com
+
+# ---------- Local Network ----------
 sp-home
