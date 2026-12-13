@@ -337,6 +337,34 @@ DOMAIN-SUFFIX,meitudata.com
 DOMAIN-SUFFIX,meitustat.com
 DOMAIN-SUFFIX,meipai.com
 
+
+# ==========================================
+# 美团 & 大众点评
+# ==========================================
+
+# 美团 & 大众点评核心业务域
+DOMAIN-SUFFIX,meituan.com
+DOMAIN-SUFFIX,meituan.net
+DOMAIN-SUFFIX,dianping.com
+DOMAIN-SUFFIX,dpfile.com
+DOMAIN-SUFFIX,sankuai.com
+DOMAIN-SUFFIX,maoyan.com
+DOMAIN-SUFFIX,kuxun.cn
+DOMAIN-SUFFIX,neixin.cn
+DOMAIN-SUFFIX,mtyun.com
+
+# 短链与跳转域名（分享链接、小程序唤起常用）
+DOMAIN-SUFFIX,dpurl.cn
+DOMAIN-SUFFIX,mturl.cn
+DOMAIN-SUFFIX,meituan.cn
+
+# 关键字兜底（防止部分边缘子域或海外节点域名漏网）
+DOMAIN-KEYWORD,meituan
+DOMAIN-KEYWORD,dianping
+DOMAIN-KEYWORD,sankuai
+
+
+
 # LeTV 乐视
 DOMAIN-SUFFIX,le.com
 DOMAIN-SUFFIX,lecloud.com
